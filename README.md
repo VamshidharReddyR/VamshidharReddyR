@@ -16,6 +16,7 @@ ________________________________________________________________________________
 🌱 Currently learning Multi-Cloud and AI-driven Engineering
 ______________________________________________________________________________________________________________________________________________________________________________
 🛠️ Technologies & Tools
+
 ☁️ Cloud
 
 AWS • Azure • GCP • Multi-Cloud
@@ -41,6 +42,8 @@ Prometheus • Grafana • Cloud Monitoring
 Python • Shell Scripting • Linux
 
 🤖 AI & Emerging Technologies
+
+Generative AI • Artificial Intelligence • AI-enabled Automation
 ______________________________________________________________________________________________________________________________________________________________________________
 📂 Featured Projects
 
