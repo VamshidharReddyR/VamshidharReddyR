@@ -1,4 +1,5 @@
 Hi 👋, I'm Vamshidhar Reddy
+
 Cloud & DevSecOps Engineer
 
 Cloud and DevSecOps Engineer with experience in designing, automating, and managing cloud-based solutions across modern infrastructure environments.
@@ -6,6 +7,7 @@ Cloud and DevSecOps Engineer with experience in designing, automating, and manag
 My focus areas include Multi-Cloud technologies, DevSecOps practices, Platform Engineering, Infrastructure as Code (IaC), GitOps, and AI-enabled automation.
 ______________________________________________________________________________________________________________________________________________________________________________
 🚀 About Me
+
 ☁️ AWS Certified DevOps Engineer – Professional
 🔧 Working on Cloud, DevOps and Platform Engineering
 🐳 Building solutions with Docker & Kubernetes
@@ -60,4 +62,5 @@ ________________________________________________________________________________
 ⚡ aws-codepipeline-cicd
 ______________________________________________________________________________________________________________________________________________________________________________
 🌐 Connect With Me
+
 LinkedIn: www.linkedin.com/in/vamshidhar-reddyr
