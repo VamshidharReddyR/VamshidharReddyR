@@ -1,16 +1,55 @@
-## Hi there 👋
+Hi 👋, I'm Vamshidhar Reddy
+Cloud & DevSecOps Engineer
 
-<!--
-**VamshidharReddyR/VamshidharReddyR** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Cloud and DevSecOps Engineer with experience in designing, automating, and managing cloud-based solutions across modern infrastructure environments.
 
-Here are some ideas to get you started:
+My focus areas include Multi-Cloud technologies, DevSecOps practices, Platform Engineering, Infrastructure as Code (IaC), GitOps, and AI-enabled automation.
+______________________________________________________________________________________________________________________________________________________________________________
+🚀 About Me
+☁️ AWS Certified DevOps Engineer – Professional
+🔧 Working on Cloud, DevOps and Platform Engineering
+🐳 Building solutions with Docker & Kubernetes
+🏗️ Automating infrastructure using Terraform
+🔄 Implementing GitOps with Argo CD
+🤖 Exploring AI & Generative AI for Cloud Automation
+📈 Passionate about Automation, CI/CD and DevSecOps
+🌱 Currently learning Multi-Cloud and AI-driven Engineering
+______________________________________________________________________________________________________________________________________________________________________________
+🛠️ Technologies & Tools
+☁️ Cloud
+AWS • Azure • GCP • Multi-Cloud
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🚀 DevOps & CI/CD
+Jenkins • GitHub Actions • GitLab CI/CD • Argo CD • GitOps
+
+☸️ Containers & Orchestration
+Docker • Kubernetes • Helm
+
+🏗️ Infrastructure as Code
+Terraform • Infrastructure as Code (IaC)
+
+📊 Monitoring
+Prometheus • Grafana • Cloud Monitoring
+
+💻 Programming & Automation
+Python • Shell Scripting • Linux
+
+🤖 AI & Emerging Technologies
+Generative AI • Artificial Intelligence • AI-enabled Automation
+______________________________________________________________________________________________________________________________________________________________________________
+📂 Featured Projects
+
+🚀 terraform-aws-infrastructure
+
+☸️ java-kubernetes-deployment
+
+🔄 argocd-gitops
+
+📦 helm-kubernetes-deployment
+
+🔐 devsecops-jenkins-pipeline
+
+⚡ aws-codepipeline-cicd
+______________________________________________________________________________________________________________________________________________________________________________
+🌐 Connect With Me
+LinkedIn: www.linkedin.com/in/vamshidhar-reddyr
