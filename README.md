@@ -1,23 +1,27 @@
 Hi 👋, I'm Vamshidhar Reddy
 
-Cloud & DevSecOps Engineer
+**Cloud & DevSecOps Engineer | AI-Driven Automation | Multi-Cloud**
 
-Cloud and DevSecOps Engineer with experience in designing, automating, and managing cloud-based solutions across modern infrastructure environments.
+AI-focused Cloud and DevSecOps Engineer with experience in designing, automating, and managing modern cloud infrastructure and deployment platforms.
 
-My focus areas include Multi-Cloud technologies, DevSecOps practices, Platform Engineering, Infrastructure as Code (IaC), GitOps, and AI-enabled automation.
+My focus areas include Generative AI, AI-enabled automation, Multi-Cloud technologies, DevSecOps practices, Platform Engineering, Infrastructure as Code (IaC), and GitOps methodologies.
+
+Passionate about leveraging AI to improve engineering workflows, automate operations, and build scalable, secure, and intelligent cloud solutions.
 ______________________________________________________________________________________________________________________________________________________________________________
-🚀 About Me
+## 🚀 About Me
 
-☁️ AWS Certified DevOps Engineer – Professional
-🔧 Working on Cloud, DevOps and Platform Engineering
-🐳 Building solutions with Docker & Kubernetes
-🏗️ Automating infrastructure using Terraform
-🔄 Implementing GitOps with Argo CD
-🤖 Exploring AI & Generative AI for Cloud Automation
-📈 Passionate about Automation, CI/CD and DevSecOps
-🌱 Currently learning Multi-Cloud and AI-driven Engineering
+- ☁️ AWS Certified DevOps Engineer – Professional
+- 🔧 Working across Cloud, DevOps, DevSecOps and Platform Engineering
+- 🐳 Building scalable cloud-native solutions using Docker and Kubernetes
+- 🏗️ Automating infrastructure provisioning using Terraform and Infrastructure as Code (IaC)
+- 🔄 Implementing GitOps practices and deployment automation with Argo CD
+- 🤖 Leveraging Generative AI and AI-powered tools to improve engineering productivity and automation workflows
+- 🚀 Exploring AI-driven automation, intelligent operations and modern engineering practices
+- 📈 Passionate about Cloud Architecture, DevSecOps, CI/CD and Platform Engineering
+- 🌍 Expanding expertise across AWS, Azure, GCP and Multi-Cloud technologies
+- 🌱 Continuously learning emerging technologies in AI, Cloud and Automation
 ______________________________________________________________________________________________________________________________________________________________________________
-🛠️ Technologies & Tools
+## 🛠️ Technologies & Tools
 
 ☁️ Cloud
 
@@ -41,13 +45,13 @@ Prometheus • Grafana • Cloud Monitoring
 
 💻 Programming & Automation
 
-Python • Shell Scripting • Linux
+Java • Python • Shell Scripting • Linux
 
 🤖 AI & Emerging Technologies
 
 Generative AI • Artificial Intelligence • AI-enabled Automation
 ______________________________________________________________________________________________________________________________________________________________________________
-📂 Featured Projects
+## 📂 Featured Projects
 
 🚀 terraform-aws-infrastructure
 
@@ -61,6 +65,6 @@ ________________________________________________________________________________
 
 ⚡ aws-codepipeline-cicd
 ______________________________________________________________________________________________________________________________________________________________________________
-🌐 Connect With Me
+## 🌐 Connect With Me
 
 LinkedIn: www.linkedin.com/in/vamshidhar-reddyr
