@@ -17,25 +17,30 @@ ________________________________________________________________________________
 ______________________________________________________________________________________________________________________________________________________________________________
 🛠️ Technologies & Tools
 ☁️ Cloud
+
 AWS • Azure • GCP • Multi-Cloud
 
 🚀 DevOps & CI/CD
+
 Jenkins • GitHub Actions • GitLab CI/CD • Argo CD • GitOps
 
 ☸️ Containers & Orchestration
+
 Docker • Kubernetes • Helm
 
 🏗️ Infrastructure as Code
+
 Terraform • Infrastructure as Code (IaC)
 
 📊 Monitoring
+
 Prometheus • Grafana • Cloud Monitoring
 
 💻 Programming & Automation
+
 Python • Shell Scripting • Linux
 
 🤖 AI & Emerging Technologies
-Generative AI • Artificial Intelligence • AI-enabled Automation
 ______________________________________________________________________________________________________________________________________________________________________________
 📂 Featured Projects
 
